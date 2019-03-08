@@ -26,3 +26,11 @@ module.exports = {
   ]
 }
 ```
+
+```sh
+yarn add --dev @commitlint/cli \
+  @commitlint/config-conventional \
+  @commitlint/config-lerna-scopes \
+  commitizen \
+  cz-lerna-changelog
+```
