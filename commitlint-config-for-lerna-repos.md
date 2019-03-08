@@ -34,3 +34,5 @@ yarn add --dev @commitlint/cli \
   commitizen \
   cz-lerna-changelog
 ```
+
+- https://yarnpkg.com/blog/2017/08/02/introducing-workspaces/
