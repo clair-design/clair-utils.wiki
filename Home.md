@@ -1,3 +1,1 @@
-Consider using `bili` instead of `microbundle` (which is poorly documented and buggy).
-
-- https://github.com/egoist/bili
+[monorepo](https://hackernoon.com/one-vs-many-why-we-moved-from-multiple-git-repos-to-a-monorepo-and-how-we-set-it-up-f4abb0cfe469)
